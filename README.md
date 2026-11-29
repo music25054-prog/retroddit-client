@@ -1,6 +1,6 @@
 # Re/tro/ddit
 ## About
-Re/tro/ddit is a new and simple client of Reddit for Android 2.2+
+Re/tro/ddit is a new and simple client of Reddit for Android 1.5+
 ## How it works
 The client works on Redlib instances through server (you can create your local server and change servers in app).
 ## Servers and instances
