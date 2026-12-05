@@ -8,6 +8,7 @@ In this moment, app has 2 official servers (one of them just redirects other) [h
 To set up your own server, you need to:
 * Open PowerShell in the folder where server.js has been downloaded.
 * Download Undici using the command `npm install undici` (if it is not already installed).
+* Run `node server.js`
 
 Instances update from instances.json in [Redlib-instances repository](https://github.com/redlib-org/redlib-instances).
 ## If server answers very long time
